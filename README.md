@@ -19,6 +19,7 @@
 > [!TIP]
 > ### 📦 Complete Jio OpenWrt Ecosystem Suite
 > • 🌍 **Global Cloud Asterisk PBX:** [jiofiber-asterisk-global-pbx](https://github.com/marufagul/jiofiber-asterisk-global-pbx) *(This Repo - Zero roaming landline calling on your phone worldwide)*  
+> • 📖 **Master Architecture Handbook:** [unlock-jio-router](https://github.com/marufagul/unlock-jio-router) *(Complete architectural breakdown)*
 > • 🚀 **5G WAN & Wi-Fi 6 Engine:** [jio-airfiber-openwrt-5g-wan](https://github.com/marufagul/jio-airfiber-openwrt-5g-wan) *(2.5G Wire-Speed, 464XLAT & HE160 Wi-Fi for JIDU6401)*  
 > • 📞 **Home Landline Voice Gateway:** [openwrt-jiofiber-voice-lan](https://github.com/marufagul/openwrt-jiofiber-voice-lan) *(Free landline calls over Wi-Fi via JioJoin & SIP)*
 
@@ -170,6 +171,19 @@ Exposing a SIP server to the public Internet without protection invites automate
 > 👉 [Read the SSH Layer 3 Tunnel Guide](docs/SSH_L3_TUNNEL_FALLBACK.md)
 
 ---
+
+
+---
+
+## ❓ Frequently Asked Questions & Voice OTP Support
+
+### Can I receive Voice OTPs while abroad through Asterisk?
+**Yes!** If an online service (WhatsApp, Google, Bank, Telegram) offers *"Verify via Phone Call"*, the call rings your smartphone anywhere in the world over WireGuard/TLS, and the automated voice reads out your OTP with zero roaming charges. (Note: SMS OTPs are delivered to your Jio account Registered Mobile Number, as fixed landlines do not support SMS).
+
+---
+
+## 🔍 Search & Device Index
+`Jio landline Asterisk PBX`, `JioFiber SIP trunk OpenWrt`, `WireGuard VoIP tunnel Jio`, `Zero roaming Jio fixed line`, `Linphone global Jio calling`, `Docker Asterisk 20 Jio`, `CGNAT bypass SIP trunk`.
 
 ## 📄 License
 
